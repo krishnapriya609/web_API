@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<h1>🌤 Weather Dashboard</h1>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Enter city name"
+list="citySuggestions">
+
+<datalist id="citySuggestions"></datalist>
+
+<button onclick="getWeather()">Search</button>
+
+</div>
+
+<div class="popular-cities">
+
+<button onclick="quickSearch('Kochi')">Kochi</button>
+<button onclick="quickSearch('Mumbai')">Mumbai</button>
+<button onclick="quickSearch('Delhi')">Delhi</button>
+<button onclick="quickSearch('London')">London</button>
+<button onclick="quickSearch('Tokyo')">Tokyo</button>
+
+</div>
+
+<div id="weatherCard" class="weather-card">
+
+<h2>Search for a city</h2>
+<p>Weather details will appear here.</p>
+
+</div>
+
+<div class="history">
+
+<h3>Recent Searches</h3>
+
+<ul id="historyList"></ul>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

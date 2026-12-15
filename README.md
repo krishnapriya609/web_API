@@ -1,4 +1,4 @@
-# 🌦️ Weather Dashboard Pro
+# 🌦️ Weather Dashboard 
 
 A modern, responsive Weather Dashboard built using **HTML, CSS, and JavaScript**. This application retrieves real-time weather information using a third-party Weather API and provides interactive features to enhance the user experience.
 
